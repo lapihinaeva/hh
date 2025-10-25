@@ -20,4 +20,5 @@ public class BankAccount {
 // как финал и ее невозможно изменить,
 // оно может быть объявлено только один раз //
 
+System.out.println("hello")
 
